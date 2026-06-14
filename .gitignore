@@ -1,0 +1,28 @@
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Virtualenv
+venv/
+.env
+.env.*
+
+# Python
+*.pyc
+*.pyo
+*.pyd
+
+# Jupyter
+.ipynb_checkpoints
+
+# Models and weights
+models/*.pt
+models/*.pth
+models/*.ckpt
+
+# Logs
+*.log
+
+# VS Code
+.vscode/
